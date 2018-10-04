@@ -14,7 +14,7 @@ column name | data type | details
 column name | data type | details
 -|-|-
 `id` | integer | not null, primary key
-`owner_id` | string | not null
+`owner_id` | string | not null, foreign key
 `marina` | string | not null
 `town` | string | not null
 `state` | string | not null
@@ -44,8 +44,8 @@ column name | data type | details
 column name | data type | details
 -|-|-
 `id` | integer | not null, primary key
-`user_id` | integer | not null
-`boat_id` | integer | not null
+`user_id` | integer | not null, foreign key
+`boat_id` | integer | not null, foreign key
 `comment` | text | not null
 `rating` | integer | not null
 `created_at` | datetime | not  null
